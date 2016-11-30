@@ -2,12 +2,12 @@
 
 ##Tutoriels regex génériques 
 
-###**Langue Anglaise***
+###**Langue Anglaise**
 > http://regular-expressions.info/tutorial.html
 > http://www.zytrax.com/tech/web/regex.htm
 > http://www.rexegg.com/
 
-###**Langue Francaise***
+###**Langue Francaise**
 > http://www.expreg.com/
 > https://msdn.microsoft.com/fr-fr/library/az24scfc(v=vs.110).aspx
 
